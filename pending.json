@@ -65,7 +65,7 @@
       "link": "https://www.veritas-a.com/news/articleView.html?idxno=643799",
       "source": "베리타스알파",
       "opinion": null,
-      "dropped": false
+      "dropped": true
     },
     {
       "title": "전문대 전문기술석사과정 2027학년 73개로 확대, 5년 만에 6배",
@@ -73,7 +73,7 @@
       "link": "https://www.veritas-a.com/news/articleView.html?idxno=644061",
       "source": "베리타스알파",
       "opinion": null,
-      "dropped": false
+      "dropped": true
     },
     {
       "title": "전북대, 창업중심대학 성과평가 전국 유일 최우수(S) 등급",
@@ -81,7 +81,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=602861",
       "source": "한국대학신문",
       "opinion": null,
-      "dropped": false
+      "dropped": true
     },
     {
       "title": "전북대-조국혁신당, 거점국립대 추가 선정 등 정책간담회",
@@ -105,7 +105,7 @@
       "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
       "source": "베리타스알파",
       "opinion": null,
-      "dropped": false
+      "dropped": true
     },
     {
       "title": "한국이민정책학회, 유학생 교육·취업·지역정착 연계 정책 논의",
@@ -113,7 +113,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=602886",
       "source": "한국대학신문",
       "opinion": null,
-      "dropped": false
+      "dropped": true
     },
     {
       "title": "2027 전북외고 경쟁률 1.22대1로 하락",
